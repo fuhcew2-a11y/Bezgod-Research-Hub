@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Everett Gilchrist — Publications & Projects</title>
+<meta property="og:title" content="Everett Gilchrist — Publications & Projects">
+<meta property="og:description" content="Signal &amp; Scythe, Bezgod research, and free guides from Hampton Roads, Virginia.">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<meta name="description" content="Signal & Scythe, Bezgod research, and free guides — publications and projects from Hampton Roads, Virginia.">
+<style>
+:root{--ink:#1c1d1b;--muted:#5a5d58;--green:#1b4332;--gold:#b08968;--bg:#f7f5f0;--card:#fff;--line:#e2ddd2}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Georgia,serif;line-height:1.6}
+.wrap{max-width:680px;margin:0 auto;padding:28px 20px 40px}
+.kicker{font-family:Arial,sans-serif;font-size:11px;font-weight:bold;letter-spacing:1.4px;color:var(--gold);text-transform:uppercase}
+h1{color:var(--green);font-size:32px;line-height:1.2;margin:8px 0}
+h2{color:var(--green);font-size:22px;margin:34px 0 8px;border-bottom:2px solid var(--green);padding-bottom:6px}
+.sub{color:var(--muted);font-style:italic;font-size:17px}
+.card{background:var(--card);border:2px solid var(--gold);border-left:6px solid var(--green);border-radius:10px;padding:18px;margin:12px 0}
+.card h3{margin:0 0 6px;color:var(--green)} .tag{font-family:Arial,sans-serif;font-size:11px;font-weight:bold;color:var(--gold);letter-spacing:1px;text-transform:uppercase}
+a{color:var(--green);cursor:pointer}
+a:focus-visible,input:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:2px} input{width:100%;padding:12px;margin:6px 0;border:1px solid var(--line);border-radius:8px;font-size:16px}
+button{width:100%;padding:13px;background:var(--green);color:#fff;border:0;border-radius:8px;font-size:16px;font-family:Arial,sans-serif;font-weight:bold;cursor:pointer}
+footer{border-top:2px solid var(--gold);margin-top:36px;padding-top:16px;font-size:13px;color:var(--muted)}
+.small{font-size:12px;color:var(--muted)}
+label.flabel{display:block;font-family:Arial,sans-serif;font-size:12px;font-weight:bold;color:var(--muted);margin-top:10px}
+label.optin{display:flex;gap:10px;align-items:flex-start;margin:14px 0;cursor:pointer}
+label.optin input{width:auto;margin:3px 0 0;cursor:pointer}
+</style></head><body><main class="wrap">
+<div class="kicker">Hampton Roads, Virginia</div>
+<h1>Everett Gilchrist</h1>
+<p class="sub">Walk in Truth, Act with Kindness. (Rìn nínú òtítọ́, ṣerere pẹ̀lú ìrẹ̀lẹ̀)</p>
+<p>Operator, builder, writer. This hub collects finished publications and projects in development — research, writing, and tools built slowly, in public, with receipts.</p>
+<p><a href="#fiction">Fiction ↓</a> &nbsp;·&nbsp; <a href="#subscribe">Subscribe ↓</a></p>
+
+<h2>Publish Ready — Coming January</h2>
+<div class="card"><span class="tag">Newsletter</span><h3>Signal &amp; Scythe Issue #001</h3><p>Launch dispatch, Sat Jan 2. Subscribe below to receive it.</p></div>
+<div class="card"><span class="tag">Fiction · Suggested 10+, light romance</span><h3>The Quiet Hour — Issue 01: The First Ledger</h3><p>Prologue opener, parchment default. Available at launch.</p></div>
+<h2 id="fiction">Fiction</h2>
+<div class="card"><span class="tag">Fiction · Suggested 10+, light romance</span><h3>The Quiet Hour — Prologue</h3>
+<p>A five-issue prologue. Parchment default; Noir available.</p>
+<p><button type="button" data-theme-choice="quiet-hour:parchment">View parchment</button> <button type="button" data-theme-choice="quiet-hour:noir">View Noir</button> <a href="REPLACE_WITH_QUIET_HOUR_DOWNLOAD_URL" download>Download</a></p></div>
+<div class="card"><span class="tag">Fiction · Suggested 13+</span><h3>Scythe Protocol</h3>
+<p>Noir default; parchment available.</p>
+<p><button type="button" data-theme-choice="scythe:noir">View Noir</button> <button type="button" data-theme-choice="scythe:parchment">View parchment</button> <a href="REPLACE_WITH_SCYTHE_DOWNLOAD_URL" download>Download</a></p></div>
+<script>
+// Sticky per-series theme choice
+document.querySelectorAll('[data-theme-choice]').forEach(b=>b.addEventListener('click',()=>{
+ const [series,theme]=b.dataset.themeChoice.split(':');
+ try{localStorage.setItem('hub_theme_'+series,theme)}catch(e){}
+ b.setAttribute('aria-pressed','true');
+}));
+</script>
+<div class="card"><span class="tag">Fiction · Preview Edition</span><h3>Join the fiction list</h3>
+<p>A work of fiction, kept separate from Signal &amp; Scythe. Preview Edition available at launch; final volume in production.</p>
+<!-- Separate fiction opt-in: own Formspree placeholder, never merged with Signal & Scythe list -->
+<form action="https://formspree.io/f/xeaknbjq" method="POST">
+<input type="hidden" name="source" value="personal-hub-fiction">
+<input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
+<label class="flabel" for="fictionEmail">Email address</label>
+<input id="fictionEmail" type="email" name="email" placeholder="Email address" required autocomplete="email">
+<label class="small optin"><input type="checkbox" name="optIn" required><span> Yes, send me Scythe Protocol fiction updates.</span></label>
+<button type="submit">Join the fiction list</button>
+</form>
+<p class="small">Separate list from Signal &amp; Scythe. No spam, no hype. We never sell or share your email for marketing — form and email providers process it only to deliver updates — and you can unsubscribe anytime.</p></div>
+
+<h2 id="subscribe">Stay in the Loop</h2>
+<p>One dispatch every Saturday. No noise in between.</p><form action="https://formspree.io/f/mdezbvqb" method="POST"><input type="hidden" name="source" value="personal-hub-signal"><input type="email" name="email" required placeholder="Email address"><label><input type="checkbox" required> Yes, send me Signal &amp; Scythe Saturdays.</label><button type="submit">Subscribe</button></form>
+
+
+<h2>Initiatives — Projects in Development</h2>
+<div class="card"><span class="tag">Newsletter</span><h3>Signal &amp; Scythe</h3>
+<p>A weekly dispatch connecting macro incentives, disciplined capital allocation, and ground-level Hampton Roads realities. Issue #001 publish-ready for Jan 2.</p></div>
+<div class="card"><span class="tag">Research</span><h3>Bezgod Research</h3>
+<p>Research, macro study notes, and projects in development. Built slowly, in public, with receipts. Study notes, not offerings.</p></div>
+<div class="card"><span class="tag">Guides</span><h3>Free Guides</h3>
+<p><strong>Build Your First AI Agent</strong> — one helper, one job, checked before it leaves your desk. Free starter guide with email signup, January.</p><p><a href="guides.html">All guides ↓</a> · <a href="about.html">About</a></p></div>
+
+
+<h2>Signal &amp; Scythe — Released Issues</h2>
+<div class="card"><p>Issue #001 archives here after its Jan 2 launch.</p></div>
+
+
+<footer>
+<p class="small">Signal &amp; Scythe / Everett Gilchrist, 3419 Virginia Beach Blvd #690, Virginia Beach, VA 23452</p>
+<p><strong>Signal &amp; Scythe:</strong> <a href="mailto:everett.signalandscythe@gmail.com">everett.signalandscythe@gmail.com</a></p>
+<p>Signal &amp; Scythe is published for general informational and educational purposes only. It is not investment, legal, or tax advice, and it is not a recommendation to buy, sell, or hold any security or property. Content is impersonal and does not consider your objectives or circumstances. Do your own research and consult a licensed professional before acting. The publisher may hold positions in assets discussed.</p>
+<p>Some projects shown are in development. Nothing on this page is an offer, solicitation, or promise of returns.</p>
+</footer>
+<p class="small">B.E.Z. — Balance. Execution. Zenith.</p></main></body></html>

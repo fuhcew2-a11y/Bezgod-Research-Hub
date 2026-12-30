@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Unsubscribe — Everett Gilchrist</title>
+<style>
+:root{--ink:#1c1d1b;--muted:#5a5d58;--green:#1b4332;--gold:#b08968;--bg:#f7f5f0;--card:#fff;--line:#e2ddd2}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Georgia,serif;line-height:1.6}
+.wrap{max-width:680px;margin:0 auto;padding:28px 20px 40px}
+.kicker{font-family:Arial,sans-serif;font-size:11px;font-weight:bold;letter-spacing:1.4px;color:var(--gold);text-transform:uppercase}
+h1{color:var(--green);font-size:30px;margin:8px 0}
+.card{background:var(--card);border:2px solid var(--gold);border-left:6px solid var(--green);border-radius:10px;padding:18px;margin:12px 0}
+button{width:100%;padding:13px;margin:6px 0;background:var(--green);color:#fff;border:0;border-radius:8px;font-size:16px;font-family:Arial,sans-serif;font-weight:bold;cursor:pointer}
+button.stopall{background:#7a2e1d}
+a{color:var(--green);cursor:pointer} a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+input{width:100%;padding:12px;margin:6px 0;border:1px solid var(--line);border-radius:8px;font-size:16px}
+.small{font-size:12px;color:var(--muted)}
+</style></head><body><main class="wrap">
+<div class="kicker">Email preferences</div>
+<h1>Email preferences</h1>
+<!-- Wording pending #10 final copy. One-click, no login. Email prefilled from ?e= link param at send time. -->
+<div class="card">
+<label for="email">Email address</label>
+<input id="email" type="email" autocomplete="email">
+<!-- Each button posts to its own Formspree placeholder; stop-all posts to both/suppression endpoint -->
+<form action="https://formspree.io/f/mdezbvqb" method="POST">
+<input type="hidden" name="list" value="signal-and-scythe"><input type="hidden" name="status" value="unsubscribed-list">
+<button type="submit">Unsubscribe from Signal &amp; Scythe only</button></form>
+<form action="https://formspree.io/f/xeaknbjq" method="POST">
+<input type="hidden" name="list" value="scythe-fiction"><input type="hidden" name="status" value="unsubscribed-list">
+<button type="submit">Unsubscribe from Scythe Protocol fiction only</button></form>
+<form action="https://formspree.io/f/mdezbvqb" method="POST">
+<input type="hidden" name="list" value="all"><input type="hidden" name="status" value="suppressed-all">
+<button class="stopall" type="submit">Stop all marketing emails from Everett Gilchrist</button></form>
+<p class="small">No login needed. Changes apply before the next send. Stopping all marketing email does not stop transactional messages about something you requested or bought (e.g., a download you asked for or a purchase receipt).</p>
+</div>
+<p class="small">Signal &amp; Scythe / Everett Gilchrist, 3419 Virginia Beach Blvd #690, Virginia Beach, VA 23452</p></main>
+<script>
+const e=new URLSearchParams(location.search).get('e');
+if(e)document.getElementById('email').value=e;
+document.querySelectorAll('form').forEach(f=>f.addEventListener('submit',()=>{
+ const i=document.createElement('input');i.type='hidden';i.name='email';
+ i.value=document.getElementById('email').value;f.appendChild(i);}));
+</script>
+</body></html>
